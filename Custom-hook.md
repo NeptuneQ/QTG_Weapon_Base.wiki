@@ -3,13 +3,13 @@
 * wep = weapons
 * ent = player or npc (I think it is impossible for other entities)
 
-## state
+## State
 
 ### QTG_OnSetState(wep,state)
 
 Called when the state is set, returns true to prevent, returns a string and number to override the state and state time
 
-## deploy + init
+## Deploy + Init
 
 ### QTG_SetupDataTables(wep)
 Insert content in SetupDataTables
@@ -22,7 +22,7 @@ Add content before Deploy
 ### QTG_Deploy(wep,ent)
 Add content after Deploy,return to override what the thingy returns
 
-## attack
+## Attack
 
 ### QTG_PrePrimaryAttack(wep)
 Called on weapon primary attack, return true to prevent
@@ -42,12 +42,12 @@ Called on weapon secondary attack
 ### QTG_Reload(wep)
 Called when the weapon is reloaded, returning true prevents
 
-## think
+## Think
 
 ### QTG_Think(wep,ent)
 Add content to Think
 
-## holster + remove
+## Holster + Remove
 
 ### QTG_PreHolster(wep,ent)
 Called before we truly holster,return to override what the thingy returns
@@ -89,7 +89,7 @@ Called when the grenade is thrown out (Only 'QTG_weapon_grenade_base' Base)
 ### QTG_IronSightSounds(wep,bool)
 Called when IronSight plays a sound when switching, return true prevents, return string overlay sound
 
-## melee
+## Melee
 
 ### QTG_MeleeHit(wep,bool)
 Melee hits an object or wall, true is Primary Attack, false is Secondary Attack (Only 'QTG_weapon_melee_base' Base)
