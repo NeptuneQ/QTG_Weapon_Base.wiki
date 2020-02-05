@@ -1,5 +1,10 @@
 ## This wiki will tell you what this base does
 
+# Introduction
+
+This mod was made because I hate too much copy and paste  
+Because I don't know how to do it, this base is very similar to the tfa base, I don't deny this
+
 # Controls
 
 * <kbd>Primary attack</kbd> | Primary attack
