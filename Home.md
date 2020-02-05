@@ -12,3 +12,5 @@ Because I don't know how to do it, this base is very similar to the tfa base, I 
 * <kbd>Hev Zoom (+zoom)</kbd> | Secondary attack (If can toggle sights)
 * <kbd>E</kbd>+<kbd>R</kbd> | Toggle firing mode
 * <kbd>C</kbd> | Toggle Inspect
+
+# Undone
