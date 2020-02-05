@@ -1,1 +1,1 @@
-Welcome to the QTG Weapon Base wiki!
+This wiki will tell you what this base does
