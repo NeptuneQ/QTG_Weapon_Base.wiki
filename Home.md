@@ -7,10 +7,11 @@ Because I don't know how to do it, this base is very similar to the tfa base, I 
 
 # Controls
 
-* <kbd>Primary attack</kbd> | Primary attack
-* <kbd>Secondary attack</kbd> | Secondary attack or toggle sights
-* <kbd>Hev Zoom (+zoom)</kbd> | Secondary attack (If can toggle sights)
-* <kbd>E</kbd>+<kbd>R</kbd> | Toggle firing mode
-* <kbd>C</kbd> | Toggle Inspect
+* <kbd>Left click (+attack)</kbd> | Primary attack
+* <kbd>Right click (+attack2)</kbd> | Secondary attack or toggle sights
+* <kbd>Hev Zoom (+zoom) or Mouse3 (+attack3)</kbd> | Secondary attack (If can toggle sights)
+* <kbd>E (+use)</kbd>+<kbd>R (+reload)</kbd> | Toggle firing mode
+* <kbd>E (+use)</kbd>+<kbd>Left click (+attack)</kbd> | Toggle Silencer
+* <kbd>C (+menu_context)</kbd> | Toggle Inspect
 
 # Undone
