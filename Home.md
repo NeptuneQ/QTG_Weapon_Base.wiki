@@ -1,5 +1,3 @@
-## This wiki will tell you what this base does
-
 # Introduction
 
 This mod was made because I hate too much copy and paste  
