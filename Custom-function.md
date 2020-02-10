@@ -194,9 +194,9 @@ If bool is true, return the weapon list directly (not a copy)
 
 Just like killicon.Add, type is the type to add kill icon
 
-## QSWEP.AddKillIconText(str wepname,str killtext)
+## QSWEP.AddKillIconText(str entclass,str killtext)
 
-Add weapon kill string  
+Add ent kill text  
 Like killicon.AddFont
 
 ## QSWEP.ResetBonePositions(ent viewmodel)
