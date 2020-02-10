@@ -1,7 +1,7 @@
 # Here is a list of all the hooks
 
 * wep = weapons
-* ent = player or npc (I think it is impossible for other entities)
+* ent = player or npc
 
 ## State
 
