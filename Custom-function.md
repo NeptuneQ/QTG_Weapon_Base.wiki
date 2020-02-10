@@ -187,7 +187,7 @@ Get all of the weapons used qtg weapon base
 
 ## QSWEP.GetQTGWep(str wepname,bool = false)
 
-Like weapons.GetStored and weapons.Get, but this function will only return weapon using qtg weapon base  
+Just like weapons.GetStored and weapons.Get, but this function will only return weapons whose base is qtg weapon base  
 If bool is true, return the weapon list directly (not a copy)
 
 ## QSWEP.AddKillIcon(num type,...)
