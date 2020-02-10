@@ -1,6 +1,6 @@
 # Custom function
 
-## QSWEP.StartNet(string netname,...,string nettype = 'Broadcast',* sendargs)
+## QSWEP.StartNet(str netname,...,str nettype = 'Broadcast',... sendargs)
 
 ~~~lua
 if SERVER then
@@ -40,7 +40,7 @@ end
 
 Player 1 will see str, 0, true
 
-## QSWEP.ReadNet(string netname,function)
+## QSWEP.ReadNet(str netname,function)
 
 ~~~lua
 if SERVER then
@@ -58,22 +58,28 @@ end
 
 Player 1 will see nice
 
-## QSWEP.AddHook(str hookname,function,id)
+## QSWEP.AddHook(str hookname,function,str hookid = nil)
 
 Just like hook.Add, except that the default id is 'qtg_weapon_base'
 
-## QSWEP.Error(str,bool)
+## QSWEP.Error(str,bool = false)
 
 Just like error  
 If bool is true, sending errors will stop
 
-## QSWEP.Assert(bool,str,bool)
+## QSWEP.Assert(bool,str,bool = false)
 
 Just like assert
 
 ## QSWEP.IsValid(...)
 
 It is exactly the same as the IsValid function, but you can enter multiple variables (the IsValid function is replaced by default)
+
+~~~lua
+if QSWEP.IsValid(Entity(1),Entity(2),Entity(3)) then
+    print('all valid')
+end
+~~~
 
 ## QSWEP.PlyUseQWEP(ent player)
 
@@ -87,7 +93,7 @@ Same as QSWEP.PlyUseQWEP
 
 Get the color of the sight, bool is true will ignore the npc camp
 
-## (Client) draw.Circle(num x,num y,num radius,num seg,color)
+## (Client) draw.Circle(num x,num y,num radius,num seg,color = nil)
 
 Draw a solid circle
 
@@ -179,7 +185,7 @@ Check if the action exists, (string variables are not supported)
 
 Get all of the weapons used qtg weapon base
 
-## QSWEP.GetQTGWep(str wepname,bool)
+## QSWEP.GetQTGWep(str wepname,bool = false)
 
 Like weapons.GetStored and weapons.Get, but this function will only return weapon using qtg weapon base  
 If bool is true, return the weapon list directly (not a copy)
@@ -219,10 +225,10 @@ Display entity blood effects
 
 ## QSWEP.GetOwner(ent)
 
-Like Entity.GetOwner  
+Like Entity:GetOwner  
 But if the owner is not found, it will directly return to the entity itself
 
-## QSWEP.CreateEnt(ent self,str entname,ent owner,str model,bool,function)
+## QSWEP.CreateEnt(ent self,str entname,ent owner = nil,str model = nil,bool = false,function = nil)
 
 Like ents.Create  
 But it will help you deal with some of the information in advance
@@ -248,7 +254,7 @@ Returns a list of replacement sounds
 
 ## QSWEP.GetPlyVM(ent ply)
 
-Just like Player.GetViewModel
+Just like Player:GetViewModel
 
 ## QSWEP.SimpleTimer(num time,... ent,function)
 
@@ -281,7 +287,7 @@ end)
 
 After a second, you will see how npc feels about you in the chat box
 
-## QSWEP.SafeRemove(ent,num removetime)
+## QSWEP.SafeRemove(ent,num removetime = 0)
 
 Just like SafeRemoveEntity
 
@@ -289,7 +295,7 @@ Just like SafeRemoveEntity
 
 Just like table.Copy, but can copy vectors and angles
 
-## QSWEP.AddAmmo(str ammoname,num giveammo,str model,tbl ammotbl)
+## QSWEP.AddAmmo(str ammoname,num giveammo = 20,str model = 'models/Items/BoxSRounds.mdl',tbl ammotbl = nil)
 
 Add ammunition quickly, bullet entities will be automatically created after adding
 
@@ -320,7 +326,7 @@ Like QSWEP.GetEnum, but returns a string
 
 Check if the event number is valid
 
-## QSWEP.AddEnum(str enumtype,str enum,num startnum)
+## QSWEP.AddEnum(str enumtype,str enum,num startnum = nil)
 
 Add event number
 
@@ -331,3 +337,33 @@ QSWEP.AddEnum(type,'Null',-1)
 QSWEP.AddEnum(type,'Cut')
 QSWEP.AddEnum(type,'Bullet')
 ~~~
+
+## Weapon:IsQSWEP()
+
+Returns whether the base used by the weapon is qtg weapon base
+
+## Player:QTG_ALTKeyDown()
+
+Returns whether the player pressed the alt button (+ zoom or + attack3)
+
+## Player:QTG_SetALTKeyDown(bool)
+
+Set whether the player presses the alt button (+ zoom or + attack3)
+
+## Weapon:QTG_CallFunc(str functionname,args = nil)
+
+Just like Weapon:CallOnClient, but this can be used on the server and client, and allows more variables
+
+## Entity:AddNWVar(str type,str name,tab extended = nil)
+
+Just like Entity:NetworkVar, but you don't need to enter the slot
+
+## Entity:SafeRemove(num removetime = 0)
+
+Safely delete the entity, it will be delayed for a few seconds before it is deleted, which can avoid red errors in the console  
+QSWEP.SafeRemove function is exactly the same as this function, and it is more secure
+You can also use SafeRemoveEntityDelayed, the effect is the same
+
+## Entity:SafeSetParent(ent,num settime = 0)
+
+Delay parenting to avoid console scarlet text
