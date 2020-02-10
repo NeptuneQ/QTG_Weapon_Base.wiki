@@ -91,7 +91,7 @@ Same as QSWEP.PlyUseQWEP
 
 ## (Client) QSWEP.GetCrosshairColor(bool)
 
-Get the color of the sight, bool is true will ignore the npc camp
+Get the color of the crosshair, bool is true will ignore the npc camp
 
 ## (Client) draw.Circle(num x,num y,num radius,num seg,color = nil)
 
