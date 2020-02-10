@@ -284,3 +284,50 @@ After a second, you will see how npc feels about you in the chat box
 ## QSWEP.SafeRemove(ent,num removetime)
 
 Just like SafeRemoveEntity
+
+## table.FullCopy(tab)
+
+Just like table.Copy, but can copy vectors and angles
+
+## QSWEP.AddAmmo(str ammoname,num giveammo,str model,tbl ammotbl)
+
+Add ammunition quickly, bullet entities will be automatically created after adding
+
+~~~lua
+QSWEP.AddAmmo('SMOD Rifle',36,'models/smoditems/box_oicw.mdl')
+QSWEP.AddAmmo('SMOD Heavy Rifle',12,'models/smoditems/boxsniperrounds.mdl',{
+    dmgtype = bit.bor(DMG_BLAST,DMG_AIRBOAT),
+    force = 5000
+})
+QSWEP.AddAmmo('SMOD Minigun',200,'models/smoditems/boxsniperrounds.mdl',{
+    dmgtype = bit.bor(DMG_BLAST,DMG_AIRBOAT),
+    force = 5000
+})
+QSWEP.AddAmmo('SMOD Flare Round',5)
+~~~
+
+Add some ammunition
+
+## QSWEP.GetEnum(str enumtype,str enum)
+
+Returns event number
+
+## QSWEP.GetEnumStr(str enumtype,num enum)
+
+Like QSWEP.GetEnum, but returns a string
+
+## QSWEP.IsValidEnum(str enumtype,str enum)
+
+Check if the event number is valid
+
+## QSWEP.AddEnum(str enumtype,str enum,num startnum)
+
+Add event number
+
+~~~lua
+local type = 'MeleeHit'
+
+QSWEP.AddEnum(type,'Null',-1)
+QSWEP.AddEnum(type,'Cut')
+QSWEP.AddEnum(type,'Bullet')
+~~~
