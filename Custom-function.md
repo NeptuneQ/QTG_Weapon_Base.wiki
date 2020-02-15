@@ -87,7 +87,7 @@ Check if the player's weapon is a qtg weapon base weapon
 
 ## QSWEP.PlayerCarryingQTGWeapon(ent player)
 
-Same as QSWEP.PlyUseQWEP
+Second name of QSWEP.PlyUseQWEP
 
 ## (Client) QSWEP.GetCrosshairColor(bool)
 
@@ -159,8 +159,8 @@ local s = [[
 
 "QSWEP.Ironsightoff"
 {
-	"channel"	    "CHAN_AUTO"
-	"volume"	    "0.2"
+    "channel"       "CHAN_AUTO"
+	"volume"        "0.2"
 	"soundlevel"    "SNDLVL_75dB"
 	"pitch"	        "PITCH_NORM"
 
@@ -219,7 +219,7 @@ Get weapon initialization hook function
 
 Just like util.Effect, except that IsFirstTimePredicted is added
 
-## QSWEP.BloodEffect(ent,vec)
+## QSWEP.BloodEffect(ent,vec pos)
 
 Display entity blood effects
 
@@ -290,6 +290,10 @@ After a second, you will see how npc feels about you in the chat box
 ## QSWEP.SafeRemove(ent,num removetime = 0)
 
 Just like SafeRemoveEntity
+
+## QSWEP.Remove(ent,num removetime = 0)
+
+Second name of QSWEP.SafeRemove
 
 ## table.FullCopy(tab)
 
