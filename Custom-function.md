@@ -97,6 +97,10 @@ Get the color of the crosshair, bool is true will ignore the npc camp
 
 Draw a solid circle
 
+## (Client) draw.GetCircleTbl(num x,num y,num radius,num seg)
+
+Returns a table of solid circles
+
 ## (Client) draw.HollowCircle(num x,num y,num radius,num seg,color)
 
 ### You should not use this, you should use surface.DrawCircle
